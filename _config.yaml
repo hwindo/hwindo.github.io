@@ -4,6 +4,10 @@ markdown: kramdown
 permalink: /blog/:year/:month/:day/:title
 highlighter: rouge
 exclude:
+  - vendor/
+  - node_modules/
+  - Gemfile
+  - Gemfile.lock
   - AGENTS.md
   - DESIGN.md
   - PRODUCT.md
