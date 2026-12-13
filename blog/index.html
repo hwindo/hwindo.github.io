@@ -6,7 +6,7 @@ title: Blog
 <h1 class="page-title">
     <span class="title">{{ page.title }}</span>
     <small class="link">
-        <a href="{{site.url}}/blog/atom.xml">rss feed</a>
+        <a href="/blog/atom.xml">RSS feed</a>
     </small>
 </h1>
 
@@ -16,7 +16,7 @@ title: Blog
         <span class="date">
             {{ post.date | date_to_string }}
         </span>
-        <a class="title" href="{{ post.url }}" title="{{ post.title }}">
+        <a class="title" href="{{ post.url | remove: ".html" }}.html" title="{{ post.title }}">
             {{ post.title }}
         </a>
     </li>

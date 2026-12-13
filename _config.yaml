@@ -5,6 +5,7 @@ permalink: /blog/:year/:month/:day/:title
 highlighter: rouge
 exclude:
   - vendor/
+  - new-design-references/
   - node_modules/
   - Gemfile
   - Gemfile.lock

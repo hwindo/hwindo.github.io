@@ -1,7 +1,6 @@
         <footer class="site-footer">
             <div>
                 <a href="/" class="wordmark" aria-label="Windo home">windo</a>
-                <p>A practical guide for businesses ready to build what they need.</p>
             </div>
             <div class="footer-links">
                 <a href="mailto:herwindo.artono@gmail.com">herwindo.artono@gmail.com</a>
@@ -9,7 +8,8 @@
                 <a href="https://github.com/hwindo" rel="noopener noreferrer">GitHub</a>
             </div>
         </footer>
-        <script type="module" src="/assets/js/app.js?build=v7"></script>
+        {% if page.layout == "frontpage" %}<script type="module" src="/assets/js/coast.js"></script>{% endif %}
+        <script type="module" src="/assets/js/app.js?build=v9"></script>
     </div>
 </body>
 

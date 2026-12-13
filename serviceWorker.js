@@ -1,5 +1,5 @@
 const logName = '[serviceWorker] ';
-const CACHE_NAME = 'windo-cache-V7';
+const CACHE_NAME = 'windo-cache-V9';
 const urlsToCache = [
     '/',
     '/index.html',
@@ -7,11 +7,13 @@ const urlsToCache = [
     '/about/index.html',
     '/blog/index.html',
     '/playground/index.html',
-    '/assets/img/windo-mountain-hero.webp',
-    '/assets/img/windo-mountain-hero-small.webp',
     '/assets/js/app.js',
     '/manifest.json',
     '/assets/icons/android-icon-144x144.png',
+    '/assets/img/coast.png',
+    '/assets/fonts/dm-sans.woff2',
+    '/assets/fonts/caslon-italic.woff2',
+    '/assets/fonts/libre-caslon-display.woff2',
     '/css/styles.css'
 ];
 

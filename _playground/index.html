@@ -1,13 +1,16 @@
 ---
 layout: default
+title: Playground
 ---
-<h1>Playground</h1>
+<h1 class="page-title">Playground</h1>
 <p>Below you'll find some of my experiments</p>
-<br>
-{% for item in site.playground %}
-    {% if item.title != 'Index' %}
-    <a href="{{item.url}}"><h2>{{item.title}} &raquo;</h2></a>
-    <p>{{item.description}}</p>    
-    <br>
-    {% endif %}
-{% endfor %}
+<ul class="experiment-list">
+  {% for item in site.playground %}
+    {% unless item.url == page.url %}
+      <li>
+        <a href="{{ item.url | remove: ".html" }}.html">{{ item.title }}</a>
+        <p>{{ item.description }}</p>
+      </li>
+    {% endunless %}
+  {% endfor %}
+</ul>
