@@ -3,6 +3,10 @@ title: "Windo Web Developer"
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title
 highlighter: rouge
+exclude:
+  - AGENTS.md
+  - DESIGN.md
+  - PRODUCT.md
 
 sass:
   sass_dir: _sass
