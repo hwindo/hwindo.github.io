@@ -1,9 +1,8 @@
 - title: Restock WMS
-  description: >-
-    A warehouse management system for Indonesian third-party logistics teams to
-    track stock from receiving through shipping. My work includes bulk printing
-    for storage labels and clearer notifications when marketplace stock sync fails.
+  caption: Tracking inventory from arrival to dispatch
+  description: Warehouse teams use Restock to track goods from arrival to dispatch. I added bulk label printing and alerts that tell operators when stock updates fail to reach a marketplace.
   url:
+    main: https://restock.tech/
     thumb: /assets/img/projects/Revota-restock-landing-page%202.png
   meta:
     role: Software Engineering
@@ -14,12 +13,10 @@
     - Marketplace Integrations
 
 - title: Storio
-  description: >-
-    A retail distribution platform that brings multi-warehouse inventory,
-    point of sale, pricing, and reporting into one system for distributors
-    and retailers. My work includes showing rack locations in picking and POS
-    workflows and improving the reliability of cashier shift history.
+  caption: Finding stock from the checkout screen
+  description: Storio connects checkout and inventory across stores and warehouses. I added rack locations to picking lists and checkout screens so staff can see where to find an item. I also fixed how the register displays past shifts.
   url:
+    main: https://storio.id/
     thumb: /assets/img/projects/storio-mark.png
     thumb_alt: Storio logo
   meta:
@@ -31,7 +28,7 @@
     - Point of Sale
 
 - title: Retail System
-  description: Building complete retail system from Sales, Customer Relationship, Reporting, and Inventory Management, on top of company's 20 years of experience in clothing retail industry. Introducing new technologies, and possibilties for exciting future.
+  description: I managed a retail product that brings sales, customer records, inventory and reporting together. The team drew on two decades of experience in clothing retail.
   url:
     thumb: /assets/img/projects/ava-revota-frontpage.png
     main: https://revota.id
@@ -51,8 +48,10 @@
     - CRM
 
 - title: E-Jet
-  description: This is an exciting product, it is not yet published so minimum details can only be written. a custom made aircraft made for Microsoft Flight Simulator. It is using web technology for its glass cockpits.
+  caption: Digital instruments for a simulated cockpit
+  description: I worked on the digital cockpit displays for a custom aircraft in Microsoft Flight Simulator. The instruments use web technology to draw flight information on screen.
   url:
+    main: https://flightsim-studio.com/e-jets
     thumb: /assets/img/projects/e-jet-dev.jpg
   meta:
     role: Software Engineer
@@ -67,7 +66,8 @@
     - XML
 
 - title: Canvas App
-  description: A utility dashboard using Canvas as main attraction, it uses the latest Vue 3, Tailwind 3, Vuex, and JSON API standard
+  caption: An interactive dashboard built with Canvas
+  description: I built the front end of a dashboard with an interactive drawing area. It uses HTML Canvas for graphics and Vue for the surrounding controls.
   otherLinks: true
   url:
     thumb: /assets/img/projects/uapi-canvas.jpg
@@ -82,7 +82,9 @@
     - JSON API
 
 - title: Budaya AI
-  description: Text Analysis application to measure company cultures. It is almost like a SaaS, each order built specifically to be integrated to its own e-learning platform. The link you see here is a demo from the real application.
+  preview_only: true
+  caption: Using text analysis to study workplace culture
+  description: I led development of a text analysis tool that helps companies study workplace culture. We adapted it to each client’s learning platform.
   otherLinks: true
   url:
     main: https://demo.budaya.site
@@ -99,7 +101,8 @@
     - Flask
 
 - title: Qopnet
-  description: a custom e-commerce, B2B later planned to be B2B2C, the challenge here is we have to be efficient to deliver a scalable e-commerce platform and by partnering with online course provider as our strategic partner, we are able to deliver a high quality site in a very tight schedule.
+  preview_only: true
+  description: I led the technical work on a business-to-business online store. We partnered with an online course provider to build the first version on a tight schedule.
   otherLinks: true
   url:
     main: https://qopnet.id/
@@ -116,7 +119,7 @@
     - Flask
 
 - title: PartsSearch
-  description: A web app for Car repairers and Parts Suppliers, based in Australia - My role was a Vue/HTML/CSS developer
+  description: I built the Vue interface for an Australian web app that connects car repair shops with parts suppliers.
   otherLinks: true
   url:
     main: https://partssearch.com.au/
