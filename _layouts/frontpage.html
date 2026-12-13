@@ -3,18 +3,8 @@ name: frontpage
 ---
 {% include header.html %}
 
-    <div id="screen-loader" class="screen-loader">
-        <img src="/assets/img/w-digital.png" alt="" class="loading-logo">
-        <div class="loading-txt">
-            w-digital.co
-        </div>
-    </div>
-
-    <section class="main">
+    <main id="main-content" tabindex="-1" class="main main-home">
         {{ content }}
-    </section>
-    <aside class="sidebar">        
-    </aside>
+    </main>
 
 {% include footer.html %}
-
