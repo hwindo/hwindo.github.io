@@ -2,17 +2,17 @@
     {% for project in site.data.project_list %}
     <li class="project-item row">
         <div class="thumbnail">
-            <a href="{{ project.url.main }}" target="_blank">
+            {% if project.url.main %}<a href="{{ project.url.main }}" target="_blank">{% endif %}
                 <figure class="img-container">                    
-                    <img src="{{ project.url.thumb }}" alt="{{ project.title }}" class="img">
+                    <img src="{{ project.url.thumb }}" alt="{{ project.url.thumb_alt | default: project.title | escape }}" class="img">
                     <figcaption>{{ project.title }}</figcaption>
                 </figure>
-            </a>
+            {% if project.url.main %}</a>{% endif %}
         </div>
         <div class="content">
-            <a href="{{project.url.main}}" target="_blank">
+            {% if project.url.main %}<a href="{{project.url.main}}" target="_blank">{% endif %}
                 <h2 class="title">{{ project.title }}</h2>
-            </a>
+            {% if project.url.main %}</a>{% endif %}
             {% if project.otherLinks %}
             <ul class="project-links">
                 {% if project.url.codepen %}

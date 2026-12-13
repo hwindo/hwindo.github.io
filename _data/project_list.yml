@@ -1,3 +1,35 @@
+- title: Restock WMS
+  description: >-
+    A warehouse management system for Indonesian third-party logistics teams to
+    track stock from receiving through shipping. My work includes bulk printing
+    for storage labels and clearer notifications when marketplace stock sync fails.
+  url:
+    thumb: /assets/img/projects/Revota-restock-landing-page%202.png
+  meta:
+    role: Software Engineering
+    year: 2026
+  tags:
+    - Warehouse Management
+    - Fulfillment
+    - Marketplace Integrations
+
+- title: Storio
+  description: >-
+    A retail distribution platform that brings multi-warehouse inventory,
+    point of sale, pricing, and reporting into one system for distributors
+    and retailers. My work includes showing rack locations in picking and POS
+    workflows and improving the reliability of cashier shift history.
+  url:
+    thumb: /assets/img/projects/storio-mark.png
+    thumb_alt: Storio logo
+  meta:
+    role: Software Engineering
+    year: 2026
+  tags:
+    - Retail Distribution
+    - Inventory Management
+    - Point of Sale
+
 - title: Retail System
   description: Building complete retail system from Sales, Customer Relationship, Reporting, and Inventory Management, on top of company's 20 years of experience in clothing retail industry. Introducing new technologies, and possibilties for exciting future.
   url:
